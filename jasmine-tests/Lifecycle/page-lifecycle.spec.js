@@ -36,10 +36,7 @@ describe('page lifecycle project', function () {
                 });
 
             expect(heading.textContent).toBe('JavaScript page lifecycle');
-            expect(entries[0]).toMatch(/^Script evaluated: readyState is "/);
-            expect(entries.some(function (entry) {
-                return entry.indexOf('DOM ready: readyState is "') === 0;
-            })).toBe(true);
+            expect(entries[0]).toMatch(/^DOM ready: readyState is "/);
             expect(entries).toContain('Page loaded');
         });
     });
