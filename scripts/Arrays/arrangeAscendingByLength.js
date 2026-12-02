@@ -2,9 +2,9 @@
 
 // Sort strings by length from shortest to longest
 const sortAscByLength = (list) => {
-    if (list.length === 0) {
-        throw new Error("The list cannot be empty");
-    }
+  if (list.length === 0) {
+    throw new Error("The list cannot be empty");
+  }
 
-    return [...list].sort((a, b) => a.length - b.length);
+  return [...list].sort((a, b) => a.length - b.length);
 };

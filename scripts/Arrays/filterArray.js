@@ -1,14 +1,14 @@
 // List of names
 const names = [
-  'Ana',
-  'Vlad',
-  'Alex',
-  'James',
-  'Thomas',
-  'Fiona',
-  'Anastasia',
-  'Zachary',
-  'Ian'
+  "Ana",
+  "Vlad",
+  "Alex",
+  "James",
+  "Thomas",
+  "Fiona",
+  "Anastasia",
+  "Zachary",
+  "Ian",
 ];
 
 /**
@@ -21,12 +21,12 @@ const names = [
 const filterNames = (names, letter) => {
   // Validate the names argument
   if (!Array.isArray(names)) {
-    throw new TypeError('The first argument must be an array.');
+    throw new TypeError("The first argument must be an array.");
   }
 
   // Validate the letter argument
-  if (typeof letter !== 'string') {
-    throw new TypeError('The letter must be a string.');
+  if (typeof letter !== "string") {
+    throw new TypeError("The letter must be a string.");
   }
 
   // Remove surrounding spaces
@@ -34,15 +34,15 @@ const filterNames = (names, letter) => {
 
   // Ensure exactly one character was provided
   if (letter.length !== 1) {
-    throw new Error('Please provide a single letter.');
+    throw new Error("Please provide a single letter.");
   }
 
   // Convert to uppercase for case-insensitive comparison
   const searchLetter = letter.toUpperCase();
 
-  return names.filter(name => {
+  return names.filter((name) => {
     // Ignore non-string values
-    if (typeof name !== 'string') {
+    if (typeof name !== "string") {
       return false;
     }
 
@@ -51,20 +51,20 @@ const filterNames = (names, letter) => {
 };
 
 // Test cases
-console.log(filterNames(names, 'A'));
+console.log(filterNames(names, "A"));
 // ['Ana', 'Alex', 'Anastasia']
 
-console.log(filterNames(names, 'a'));
+console.log(filterNames(names, "a"));
 // ['Ana', 'Alex', 'Anastasia']
 
-console.log(filterNames(names, 'J'));
+console.log(filterNames(names, "J"));
 // ['James']
 
-console.log(filterNames(names, 'T'));
+console.log(filterNames(names, "T"));
 // ['Thomas']
 
-console.log(filterNames(names, ' Z '.trim()));
+console.log(filterNames(names, " Z ".trim()));
 // ['Zachary']
 
-console.log(filterNames(names, 'I'));
+console.log(filterNames(names, "I"));
 // ['Ian']

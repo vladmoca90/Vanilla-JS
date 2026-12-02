@@ -1,4 +1,4 @@
-'use strict';
+"use strict";
 
 // ---------------------------------------------------------
 // Finding elements in an array
@@ -14,34 +14,34 @@
 // ---------------------------------------------------------
 
 const animals = [
-    { name: 'Tibbers', type: 'cat', isNeutered: true, age: 2 },
-    { name: 'Fluffball', type: 'rabbit', isNeutered: false, age: 1 },
-    { name: 'Strawhat', type: 'cat', isNeutered: true, age: 5 }
+  { name: "Tibbers", type: "cat", isNeutered: true, age: 2 },
+  { name: "Fluffball", type: "rabbit", isNeutered: false, age: 1 },
+  { name: "Strawhat", type: "cat", isNeutered: true, age: 5 },
 ];
 
 // Validate that animals is an array
 if (!Array.isArray(animals)) {
-    throw new TypeError('Expected animals to be an array.');
+  throw new TypeError("Expected animals to be an array.");
 }
 
 // Find the first cat
-const firstCat = animals.find(animal => animal.type === 'cat');
+const firstCat = animals.find((animal) => animal.type === "cat");
 
 // Find all cats
-const allCats = animals.filter(animal => animal.type === 'cat');
+const allCats = animals.filter((animal) => animal.type === "cat");
 
 // Display results
-console.log('First cat:');
+console.log("First cat:");
 console.log(firstCat);
 
-console.log('\nAll cats:');
+console.log("\nAll cats:");
 console.log(allCats);
 
 // Handle the case where no match exists
-const firstDog = animals.find(animal => animal.type === 'dog');
+const firstDog = animals.find((animal) => animal.type === "dog");
 
 if (!firstDog) {
-    console.log('\nNo dog was found.');
+  console.log("\nNo dog was found.");
 }
 
 /*

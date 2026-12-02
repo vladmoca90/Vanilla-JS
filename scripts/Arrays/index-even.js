@@ -7,25 +7,25 @@
  * @throws {Error} If the array is empty.
  */
 const removeEvenIndexes = (list) => {
-    // Validate input type
-    if (!Array.isArray(list)) {
-        throw new TypeError("Input must be an array.");
+  // Validate input type
+  if (!Array.isArray(list)) {
+    throw new TypeError("Input must be an array.");
+  }
+
+  // Validate array is not empty
+  if (list.length === 0) {
+    throw new Error("The array cannot be empty.");
+  }
+
+  const newList = [];
+
+  for (let i = 0; i < list.length; i++) {
+    if (i % 2 !== 0) {
+      newList.push(list[i]);
     }
+  }
 
-    // Validate array is not empty
-    if (list.length === 0) {
-        throw new Error("The array cannot be empty.");
-    }
-
-    const newList = [];
-
-    for (let i = 0; i < list.length; i++) {
-        if (i % 2 !== 0) {
-            newList.push(list[i]);
-        }
-    }
-
-    return newList;
+  return newList;
 };
 
 // Example usage
