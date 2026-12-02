@@ -1,14 +1,14 @@
 // An object containing information about a country.
 
 const country = {
-    name: 'United States',
-    population: 323, // Population in millions
-    capital: 'Washington, D.C.',
-    otherCities: ['Los Angeles', 'Chicago', 'Miami', 'Houston'],
-    size: 9826630, // Area in square kilometres
-    region: 'North America',
-    independence: 1776,
-    landlocked: false,
+  name: "United States",
+  population: 323, // Population in millions
+  capital: "Washington, D.C.",
+  otherCities: ["Los Angeles", "Chicago", "Miami", "Houston"],
+  size: 9826630, // Area in square kilometres
+  region: "North America",
+  independence: 1776,
+  landlocked: false,
 };
 
 // Returns an array of the object's property names.

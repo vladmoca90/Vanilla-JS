@@ -1,11 +1,11 @@
 // Objects can be used as dictionaries (key-value stores).
 
 const animalDict = {
-    bird: "goose",
-    fish: "shark",
-    insect: "spider",
-    mammal: "wolf",
-    reptile: "monitor",
+  bird: "goose",
+  fish: "shark",
+  insect: "spider",
+  mammal: "wolf",
+  reptile: "monitor",
 };
 
 // Access or update values using bracket notation.

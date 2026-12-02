@@ -1,25 +1,25 @@
 // An object representing a country and its properties.
 
 const country = {
-    name: "Uzbekistan",
-    population: 27, // Population in millions
-    capital: "Tashkent",
-    otherCities: ["Samarkand", "Bukhara", "Nukus"],
+  name: "Uzbekistan",
+  population: 27, // Population in millions
+  capital: "Tashkent",
+  otherCities: ["Samarkand", "Bukhara", "Nukus"],
 };
 
 // Adds additional properties to a country object.
 const addToCountry = (country) => {
-    // Validate the object
-    if (!country) {
-        throw new Error("A country object is required.");
-    }
+  // Validate the object
+  if (!country) {
+    throw new Error("A country object is required.");
+  }
 
-    return Object.assign(country, {
-        size: 447400, // Area in square kilometres
-        region: "Central Asia",
-        continent: "Asia",
-        independence: 1991,
-    });
+  return Object.assign(country, {
+    size: 447400, // Area in square kilometres
+    region: "Central Asia",
+    continent: "Asia",
+    independence: 1991,
+  });
 };
 
 // Update the country object

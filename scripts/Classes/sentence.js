@@ -1,13 +1,13 @@
 class Sentence {
-    constructor(word) {
-        this.word = word;
-    }
+  constructor(word) {
+    this.word = word;
+  }
 }
 
 class Greeting extends Sentence {
-    get wordType() {
-        return `The word is ${this.word}`;
-    }
+  get wordType() {
+    return `The word is ${this.word}`;
+  }
 }
 
 const greeting = new Greeting("Hello world!");

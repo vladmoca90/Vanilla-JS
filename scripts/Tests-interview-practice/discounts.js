@@ -59,27 +59,27 @@ const items = cart.map((item) => {
     price_after_discount: priceAfterDiscount.toFixed(2),
     total_after_discount: totalAfterDiscount.toFixed(2),
     discount_amount: (discountAmount * qnty).toFixed(2),
-    total_before_discount: totalBeforeDiscount.toFixed(2)
+    total_before_discount: totalBeforeDiscount.toFixed(2),
   };
 });
 
 // reduce adds all item totals together
 const totalBeforeDiscount = items.reduce(
   (total, item) => total + Number(item.total_before_discount),
-  0
+  0,
 );
 
 // reduce adds all discounted totals together
 const totalAfterDiscount = items.reduce(
   (total, item) => total + Number(item.total_after_discount),
-  0
+  0,
 );
 
 // Create the final object in the expected format
 const result = {
   items,
   total_before_discount: totalBeforeDiscount.toFixed(2),
-  total_after_discount: totalAfterDiscount.toFixed(2)
+  total_after_discount: totalAfterDiscount.toFixed(2),
 };
 
 console.log(result);

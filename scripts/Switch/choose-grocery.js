@@ -1,27 +1,27 @@
 const getGrocery = (groceryItem) => {
-    // Validate the input
-    if (!groceryItem || groceryItem.trim().length === 0) {
-        throw new Error("A grocery item is required.");
-    }
+  // Validate the input
+  if (!groceryItem || groceryItem.trim().length === 0) {
+    throw new Error("A grocery item is required.");
+  }
 
-    // Convert to lowercase so the function accepts
-    // "Papaya", "PAPAYA", "papaya", etc.
-    switch (groceryItem.toLowerCase()) {
-        case "tomato":
-            return "Tomatoes are £0.79";
+  // Convert to lowercase so the function accepts
+  // "Papaya", "PAPAYA", "papaya", etc.
+  switch (groceryItem.toLowerCase()) {
+    case "tomato":
+      return "Tomatoes are £0.79";
 
-        case "lime":
-            return "Limes are £1.49";
+    case "lime":
+      return "Limes are £1.49";
 
-        case "apple":
-            return "Apples are £0.99";
+    case "apple":
+      return "Apples are £0.99";
 
-        case "papaya":
-            return "Papayas are £1.29";
+    case "papaya":
+      return "Papayas are £1.29";
 
-        default:
-            return `Sorry, we ran out of ${groceryItem}.`;
-    }
+    default:
+      return `Sorry, we ran out of ${groceryItem}.`;
+  }
 };
 
 // Print the returned message

@@ -1,15 +1,13 @@
 const alerts = [
-    { id: 1, service: "payments" },
-    { id: 2, service: "users" },
-    { id: 3, service: "payments" },
-    { id: 4, service: "orders" }
+  { id: 1, service: "payments" },
+  { id: 2, service: "users" },
+  { id: 3, service: "payments" },
+  { id: 4, service: "orders" },
 ];
 
 // Return unique services names from the alerts array
 
-const services = [
-    ...new Set(alerts.map(alert => alert.service))
-];
+const services = [...new Set(alerts.map((alert) => alert.service))];
 
 // What does Set do?
 

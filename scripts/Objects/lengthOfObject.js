@@ -10,13 +10,10 @@ const student = {
   accommodation: "Maple Bank",
 };
 
-const getStudentPropertyCount = (obj) => { // Changed parameter name
+const getStudentPropertyCount = (obj) => {
+  // Changed parameter name
   // Check if the argument is a valid object.
-  if (
-    obj === null ||
-    typeof obj !== "object" ||
-    Array.isArray(obj)
-  ) {
+  if (obj === null || typeof obj !== "object" || Array.isArray(obj)) {
     throw new Error("Expected a non-null object.");
   }
 

@@ -2,22 +2,22 @@
 
 // https://www.linkedin.com/pulse/javascript-most-commonly-asked-data-structure-questions-sanjay-kumar/ (example)
 
-const checkPalindromeText = text => {
-    if (text.length === 0) {
-        throw new Error("The text must be provided");
-    }
-    if (text.length === 1) {
-        return text;
-    }
+const checkPalindromeText = (text) => {
+  if (text.length === 0) {
+    throw new Error("The text must be provided");
+  }
+  if (text.length === 1) {
+    return text;
+  }
 
-    let palindrome = text.split("").reverse().join("");
+  let palindrome = text.split("").reverse().join("");
 
-    if (text === palindrome) {
-        return true;
-    }
+  if (text === palindrome) {
+    return true;
+  }
 
-    return false;
-}
+  return false;
+};
 
 // checkPalindromeText("t"); => return "t";
 // checkPalindromeText("dad"); => return true;

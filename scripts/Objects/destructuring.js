@@ -32,11 +32,7 @@ console.log(isMarried);
 // Rename variables while destructuring
 // =======================
 
-const {
-  name: myName,
-  age: myAge,
-  isMarried: myMarriedStatus,
-} = person;
+const { name: myName, age: myAge, isMarried: myMarriedStatus } = person;
 
 console.log(myName);
 console.log(myAge);

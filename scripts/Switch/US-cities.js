@@ -2,31 +2,31 @@
 // The 'name' property contains the city's name.
 
 const city = {
-    name: "New York City",
+  name: "New York City",
 };
 
 // The function analyzes the city name
 // and returns a message based on its value.
 
 const getCity = (city) => {
-    // Validate the object
-    if (!city || !city.name || city.name.trim().length === 0) {
-        throw new Error("A city name is required.");
-    }
+  // Validate the object
+  if (!city || !city.name || city.name.trim().length === 0) {
+    throw new Error("A city name is required.");
+  }
 
-    switch (city.name) {
-        case "New York City":
-            return "The city is called New York City.";
+  switch (city.name) {
+    case "New York City":
+      return "The city is called New York City.";
 
-        case "Los Angeles":
-            return "This Californian city is Los Angeles.";
+    case "Los Angeles":
+      return "This Californian city is Los Angeles.";
 
-        case "Atlanta":
-            return "Atlanta is the capital of Georgia.";
+    case "Atlanta":
+      return "Atlanta is the capital of Georgia.";
 
-        default:
-            return `Sorry, information about ${city.name} is not available.`;
-    }
+    default:
+      return `Sorry, information about ${city.name} is not available.`;
+  }
 };
 
 // Display the result

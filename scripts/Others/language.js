@@ -3,14 +3,14 @@ const language = {
 
   set current(name) {
     this.log.push(name);
-  }
+  },
 };
 
-language.current = 'English';
+language.current = "English";
 console.log(language.log); // ['English']
 
-language.current = 'French';
+language.current = "French";
 console.log(language.log); // ['English', 'French']
 
-language.current = 'Spanish';
+language.current = "Spanish";
 console.log(language.log); // ['English', 'French', 'Spanish']
